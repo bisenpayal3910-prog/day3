@@ -1,10 +1,10 @@
 
-let nameA = prompt("What is your name?");
+let name = prompt("What is your name?");
 
-if (!nameA) {
+if (!name) {
     alert("Invalid Name");
 } else {
-    alert(`hello ${nameA} wellcome to our page`);
+    alert(`hello ${name} wellcome to our page`);
 }
 
 let name1 = prompt("whats your name");
@@ -77,12 +77,6 @@ if(question ==="bhopal"){
     alert("Wrong Ansewer");
 }
 
-
-. Logout Confirmation
-Simulate logout using a function
-Use confirm()
-• OK → “Logged out successfully”
-• Cancel → “You are still logged in”
 
 let logout = confirm("Are you sure you want to log out?");
 
